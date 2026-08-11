@@ -1,4 +1,4 @@
-# 🎫 HelpDesk — Application Full Stack & CI/CD
+# 🎫 HelpDeskPro — Application Full Stack & CI/CD
 
 ## 📌 Présentation
 
